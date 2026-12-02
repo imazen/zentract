@@ -46,15 +46,15 @@ unpublished, and version in lockstep.
 - GitHub Actions CI: test matrix (Linux/macOS/Windows on x86-64, plus Linux and
   macOS on ARM64), clippy, rustfmt, and MSRV (1.88) checks (d11d230, 6de10f8).
 - Versioned public-API surface snapshots regenerated on every test run, with a
-  conservative ablation report (d4de5d2, 59ab16b).
+  conservative ablation report (6aca1a7, f31ae19).
 - Per-package `exclude` lists and standard `.gitignore` entries so tooling noise
   stays out of published tarballs (4d2fc65, 3ebb5af).
 
 #### Changed
 - CI test matrix: drop `macos-26-intel`, keeping `macos-latest` (ARM64).
 - Public-API snapshot runner migrated to the CI-free zenutils-apidoc 0.1.0
-  package (556d029).
-- Dependencies refreshed (b1d6e11, fc1d8e0, efa45ab, 634b326).
+  package (8526528).
+- Dependencies refreshed (b1d6e11, fc1d8e0, efa45ab, 1c010c1).
 - Dual licensing standardized as AGPL-3.0 OR Imazen Commercial (0f263f1).
 
 #### Docs
