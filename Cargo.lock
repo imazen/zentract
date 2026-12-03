@@ -1027,9 +1027,9 @@ checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "tract-core"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "db066e603a8d35618cbae33b5c2819e3df1355b20fe2eded178164a69e264922"
+checksum = "894985b80e4d998052152109b53d8bdc3e28920f4c08c991e834dfcf5110ab68"
 dependencies = [
  "anyhow",
  "anymap3",
@@ -1053,9 +1053,9 @@ dependencies = [
 
 [[package]]
 name = "tract-data"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "066e03651e0ba35ed39b3c969e3a831a8d33150c7ff88f804ce49db773053173"
+checksum = "947207b99d70a8b6a92e134eb1440e849899cb8a50c1fb820a368e6e1a075f44"
 dependencies = [
  "anyhow",
  "downcast-rs",
@@ -1079,9 +1079,9 @@ dependencies = [
 
 [[package]]
 name = "tract-hir"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f0cc7262b3858f7f1073e4ccebd8cfd92b6c98320bd3ba7981ea82865b9e4367"
+checksum = "b326bfae943a7874985d828c941a1acae7c0b80812df9acb8b89cbf52aeea0a4"
 dependencies = [
  "derive-new",
  "log",
@@ -1090,9 +1090,9 @@ dependencies = [
 
 [[package]]
 name = "tract-linalg"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f3069efb85f55f8e5aa4c3ab8662c97778ab937c7649b03430e2f47dab950db"
+checksum = "1d2cdb4e65f7c78ca825549938837620d80737cf748d6ff7a74e9af448796c9e"
 dependencies = [
  "byteorder",
  "cc",
@@ -1118,9 +1118,9 @@ dependencies = [
 
 [[package]]
 name = "tract-nnef"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8aa8dced96a09211f105e79539805373a5f79744acfae206a4d69724f235f863"
+checksum = "5e9aa41325cd41de1bc5bcea9c8def96574fe9286b4052f13d83b8a8bd663c8e"
 dependencies = [
  "byteorder",
  "flate2",
@@ -1138,9 +1138,9 @@ dependencies = [
 
 [[package]]
 name = "tract-onnx"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c6b7937d0277de7b98c61967e84a4bce6b8188f1006e43977a5b0d170d361192"
+checksum = "c6b925a14f8017307877d01162d90d6c27e7c4cab4606a10a87fb6628f678d3b"
 dependencies = [
  "bytes",
  "derive-new",
@@ -1156,9 +1156,9 @@ dependencies = [
 
 [[package]]
 name = "tract-onnx-opl"
-version = "0.22.5"
+version = "0.22.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dc4783df2980dd8033c08fb703ef07cdca27897385c1657fd69692c80e71eaff"
+checksum = "90af397421f0ad572c0a7ac33a5c2af0bb3b6aa7153627948546e76590bb842b"
 dependencies = [
  "getrandom",
  "log",
